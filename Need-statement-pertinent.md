@@ -5,8 +5,34 @@ People with special needs, need assistance for their day today activities like e
 
 **flow chart**
 
- _assistance devices_ 
+| _assistance devices for_ |
+| --- | 
+| **hand** | 
+| Parkinson (Spoon for hand tremor) |
+| broken wrist (Prosthetic Hand) | 
 
-| ------ | ------ | ------ | ------ | ------ | 
-| hand | Parkinson | Spoon for hand tremor | Prosthetic Hand |
+
+| _assistance devices for_ |
+| --- |
+| **leg** |
+| Paralysis (wheel chair) |
+| broken leg (prosthetic leg) |
+
+| _assistance devices_ |
+| --- |
+| **Eye** |
+| blindness (smart blind stick , laser operated) |
+
+| _assistance devices_ |
+| --- |
+|**ear**|
+| Conducting and sensor in hearing loss,Machines circuits, aid |
+
+
+**_Existing devices_**
+
+
+
+
+
 
