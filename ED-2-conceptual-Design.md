@@ -35,7 +35,7 @@ Design a prosthetic arm, which is easy to use, helps a person, to perform daily 
 **Task 2.4: List the inputs, outputs of the system and represent black box model**
 
 
-> inputs and outputs of _system_
+> inputs and outputs of _black box system_
 
 | input | output |
 | --- | --- |
