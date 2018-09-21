@@ -1,0 +1,68 @@
+
+**Task 2.1: For the chosen need statement, writing the _problem definition_**
+| - | 
+Design a prosthetic arm, which is easy to use, helps a person, to perform daily activities, with ease. With nice User interface, effective grip, non-toxic materials 
+
+
+
+**Task 2.2: Write _Use case diagram_ to represent the above system.**
+
+> Functions
+
+|Table 1: _Use case diagram_ |   
+| ---- |
+|Lifting the objects|
+|Gripping|
+|Holding|
+|Tilting movement|
+
+**Task 2.3**
+
+
+> functional chart
+
+| use case   | functions |  
+| --- | --- |
+| use case 1 | Easily wrap the object in hand |
+| use case 1 | Do movement holding in hand    |
+| use case 2 | holding with every finger      |
+| use case 2 | Stiff Mechanism                |
+| use case 3 | all the fingers are fully straight |
+| use case 3 | Able to lift normal day to day material |
+| use case 4 | Easily tilt with desired angle |
+| use case 4 | tilting control |
+
+**Task 2.4: List the inputs, outputs of the system and represent black box model**
+
+
+> inputs and outputs of _system_
+
+| input | output |
+| --- | --- |
+| Electricity | Electricity |
+| Data | Data |
+| Material | Material |
+
+
+> Glass box
+
+| function | sub functions |
+| --- | --- |
+| lifting the objects | wrapping | movement with holding objects |
+| griping | functioning of every finger to hold | fingers are stiff |
+| holding | all fingers are as straight, as  ‘a plan’ on a graph | Able to lift normal, day to day material |
+| tilting movement | tilting with desired angle | fingers are stiff while tilting |
+
+
+**Morphological Chart**
+
+| function | Mean1 | Mean2 | Mean3 | Mean4 |
+|   ----   | ----  | ----  |  ---- | ---- |
+|lifting the object | hydraulic | elasticity | spring | motor |
+|griping | magnets | elasticity | motor | hydraulic |
+|holding | magnets | Motor | spring | hydraulic |
+|tilting movement | ball baring | single ball joint | belt driven | motor |
+
+
+**conceptual Models**
+
