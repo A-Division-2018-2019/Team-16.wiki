@@ -70,5 +70,8 @@ Design a prosthetic arm, which is easy to use, helps a person, to perform daily 
  ![capture ed 1](https://user-images.githubusercontent.com/42428997/45914208-4b578e80-be5f-11e8-9a97-d9d483a9405f.PNG)
 
 
-
  ![capture ed 2](https://user-images.githubusercontent.com/42428997/45914235-b43f0680-be5f-11e8-8ddf-c7acb607f345.PNG)
+
+
+ ![capture ed 3](https://user-images.githubusercontent.com/42428997/45914277-2dd6f480-be60-11e8-9bd1-9abfbd35dbb0.PNG) 
+
