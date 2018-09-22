@@ -64,5 +64,8 @@ Design a prosthetic arm, which is easy to use, helps a person, to perform daily 
 |tilting movement | ball baring | single ball joint | belt driven | motor |
 
 
+
 **conceptual Models**
+
+ ![capture ed 1](https://user-images.githubusercontent.com/42428997/45914208-4b578e80-be5f-11e8-9a97-d9d483a9405f.PNG)
 
