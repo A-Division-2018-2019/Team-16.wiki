@@ -73,6 +73,14 @@ Glass box
 >Glass box chart
 
 
+
+
+![glass box](https://user-images.githubusercontent.com/42428997/45918064-c8eebf00-be9e-11e8-9a23-56b768799375.PNG)
+
+
+
+
+
 **Morphological Chart**
 
 | function | Mean1 | Mean2 | Mean3 | Mean4 |
@@ -81,6 +89,8 @@ Glass box
 |griping | magnets | elasticity | motor | hydraulic |
 |holding | magnets | Motor | spring | hydraulic |
 |tilting movement | ball baring | single ball joint | belt driven | motor |
+
+
 
 
 
