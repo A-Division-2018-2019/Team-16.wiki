@@ -31,7 +31,11 @@ People with special needs, need assistance for their day today activities like e
 >Flow chart diagram
 
 
-**_Existing devices_**
+![flow chart diagram](https://user-images.githubusercontent.com/42428997/45918253-b75ae680-bea1-11e8-9886-2cc931b0ae95.PNG)
+
+
+
+**Existing devices**
 
 
 
