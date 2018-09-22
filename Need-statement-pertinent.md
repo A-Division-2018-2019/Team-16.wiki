@@ -28,6 +28,8 @@ People with special needs, need assistance for their day today activities like e
 |**ear**|
 | Conducting and sensor in hearing loss,Machines circuits, aid |
 
+>Flow chart diagram
+
 
 **_Existing devices_**
 
