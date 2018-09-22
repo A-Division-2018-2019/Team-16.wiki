@@ -16,6 +16,8 @@ Design a prosthetic arm, which is easy to use, helps a person, to perform daily 
 |Holding|
 |Tilting movement|
 
+
+
 **Task 2.3**
 
 
