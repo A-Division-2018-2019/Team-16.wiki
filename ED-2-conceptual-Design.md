@@ -13,16 +13,16 @@ Design a prosthetic arm, which is easy to use, helps a person, to perform daily 
 
 |Table 1: _Use case diagram_ |   
 | ---- |
-|Lifting the objects|
-|Gripping|
-|Holding|
-|Tilting movement|
+|1.Lifting the objects|
+|2.Gripping|
+|3.Holding|
+|4.Tilting movement|
 
 
 **Task 2.3**
 
 
-> functional chart
+> function table
 
 | use case   | functions |  
 | --- | --- |
@@ -36,6 +36,10 @@ Design a prosthetic arm, which is easy to use, helps a person, to perform daily 
 | use case 4 | tilting control |
 
 
+>chart
+
+
+![fun3](https://user-images.githubusercontent.com/42428997/45918108-6a761080-be9f-11e8-93b1-c24e0613075c.PNG)
 
 
 
