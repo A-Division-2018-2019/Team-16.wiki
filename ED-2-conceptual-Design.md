@@ -37,7 +37,7 @@ Design a prosthetic arm, which is easy to use, helps a person, to perform daily 
 | use case 4 | Easily tilt with desired angle |
 | use case 4 | tilting control |
 
-![functional chart](https://user-images.githubusercontent.com/42428997/45914487-6cba7980-be63-11e8-991f-c309e159606e.PNG)
+
 
 **Task 2.4: List the inputs, outputs of the system and represent black box model**
 
@@ -52,7 +52,12 @@ Design a prosthetic arm, which is easy to use, helps a person, to perform daily 
 
 **_black box_**
 
+ 
  ![black box](https://user-images.githubusercontent.com/42428997/45914695-42b68680-be66-11e8-9945-3eb5b8630389.PNG)
+
+>table
+
+ ![black box 2](https://user-images.githubusercontent.com/42428997/45917821-fafe2200-be9a-11e8-8e45-84cd69ad080e.PNG)
 
  
 Glass box
