@@ -19,8 +19,6 @@ Design a prosthetic arm, which is easy to use, helps a person, to perform daily 
 |Tilting movement|
 
 
-
-
 **Task 2.3**
 
 
@@ -36,6 +34,9 @@ Design a prosthetic arm, which is easy to use, helps a person, to perform daily 
 | use case 3 | Able to lift normal day to day material |
 | use case 4 | Easily tilt with desired angle |
 | use case 4 | tilting control |
+
+
+
 
 
 
