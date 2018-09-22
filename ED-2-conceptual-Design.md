@@ -52,8 +52,10 @@ Design a prosthetic arm, which is easy to use, helps a person, to perform daily 
 
 > black box
 
+ ![black box](https://user-images.githubusercontent.com/42428997/45914695-42b68680-be66-11e8-9945-3eb5b8630389.PNG)
 
-> Glass box
+
+Glass box
 
 | function | sub functions |
 | --- | --- |
@@ -61,6 +63,8 @@ Design a prosthetic arm, which is easy to use, helps a person, to perform daily 
 | griping | functioning of every finger to hold | fingers are stiff |
 | holding | all fingers are as straight, as  ‘a plan’ on a graph | Able to lift normal, day to day material |
 | tilting movement | tilting with desired angle | fingers are stiff while tilting |
+
+>Glass box chart
 
 
 **Morphological Chart**
