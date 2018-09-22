@@ -4,10 +4,12 @@
 Design a prosthetic arm, which is easy to use, helps a person, to perform daily activities, with ease. With nice User interface, effective grip, non-toxic materials 
 
 
-
 **Task 2.2: Write _Use case diagram_ to represent the above system.**
 
-> Functions
+![use case 2](https://user-images.githubusercontent.com/42428997/45917715-54655180-be99-11e8-9afd-21509a0da042.PNG)
+
+
+**_Functions_**
 
 |Table 1: _Use case diagram_ |   
 | ---- |
@@ -48,11 +50,11 @@ Design a prosthetic arm, which is easy to use, helps a person, to perform daily 
 | Data | Data |
 | Material | Material |
 
-> black box
+**_black box_**
 
  ![black box](https://user-images.githubusercontent.com/42428997/45914695-42b68680-be66-11e8-9945-3eb5b8630389.PNG)
 
-
+ 
 Glass box
 
 | function | sub functions |
