@@ -1,6 +1,6 @@
 **Need Statement 1**
 
-| People with special needs, need assistance for their day today activities like eating, buttoning the shirt, combing, wearing shoes and drinking. Design a way to help such people to carry out their day today activities without assistance of other persons. Your solutions should concentrate on ease and comfort of the user. |
+| People with special needs, need assistance for their day today activities like eating, buttoning the shirt, combing, wearing shoes and drinking. Design a way to help such people to carry out their day today activities without assistance of other persons. Your solutions should concentrate on ease and comfort of the user.|
 | - |
 
 
@@ -50,7 +50,8 @@ The stabilizing handle contains sensors that detect hand motion and a small onbo
 
 It costs about $34.95 (2473.062 INR)
 
-[go to the Liftware website](www.liftware.com)
+[click on this link to visit Liftware website](www.liftware.com)
+
 
 
 2) Artificial leg
@@ -130,7 +131,12 @@ Early devices, such as ear trumpets or ear horns, were passive amplification con
 ![p13](https://user-images.githubusercontent.com/42428997/45927659-05302700-bf54-11e8-9a69-5c9d09b93b9e.PNG)
 
 
-**_References_**
+
+**_References:_**
+
+[[1] [1.1]](www.liftware.com/study/)
+
+[[2] [2.1]](https://www.google.co.in/imgres?imgurl=https://cs9.pikabu.ru/post_img/2018/03/14/11/1521055121132525406.jpg&imgrefurl=https://pikabu.ru/story/kak_ya_uchilsya_khodit_5776376&h=360&w=640&tbnid=qFFIAXKvKze4yM&tbnh=168&tbnw=300&usg=__Cq1ydyy4jgHUfGm1IArLKP-xSaU=&hl=en-IN&docid=CkPsZNSJIzgQlM)
 
 
 
