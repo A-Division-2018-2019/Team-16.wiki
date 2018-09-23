@@ -35,6 +35,7 @@ Design a prosthetic arm, which is easy to use, helps a person, to perform daily 
 | use case 4 | Easily tilt with desired angle |
 | use case 4 | tilting control |
 
+on Analyzing the above data, we conclude 
 
 >chart
 
@@ -74,15 +75,15 @@ Glass box
 | holding | all fingers are as straight, as  ‘a plan’ on a graph | Able to lift normal, day to day material |
 | tilting movement | tilting with desired angle | fingers are stiff while tilting |
 
+
+
 >Glass box chart
-
-
 
 
 ![glass box](https://user-images.githubusercontent.com/42428997/45918064-c8eebf00-be9e-11e8-9a23-56b768799375.PNG)
 
 
-
+on the information based on the above data, we get:
 
 
 **Morphological Chart**
@@ -98,7 +99,12 @@ Glass box
 
 
 
-**conceptual Models**
+
+
+
+
+**conceptual Models** `Hand drawn`
+
 
  ![capture ed 1](https://user-images.githubusercontent.com/42428997/45914208-4b578e80-be5f-11e8-9a97-d9d483a9405f.PNG)
 
