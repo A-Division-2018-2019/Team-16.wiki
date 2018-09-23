@@ -33,7 +33,7 @@
 
 >Flow chart diagram
 
-
+![t](https://user-images.githubusercontent.com/42428997/45927869-fa779100-bf57-11e8-8e36-4ef892e8f8e1.PNG)
 
 
 **Existing devices**
