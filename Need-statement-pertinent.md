@@ -138,6 +138,52 @@ Early devices, such as ear trumpets or ear horns, were passive amplification con
 
 [[2] [2.1]](https://www.google.co.in/imgres?imgurl=https://cs9.pikabu.ru/post_img/2018/03/14/11/1521055121132525406.jpg&imgrefurl=https://pikabu.ru/story/kak_ya_uchilsya_khodit_5776376&h=360&w=640&tbnid=qFFIAXKvKze4yM&tbnh=168&tbnw=300&usg=__Cq1ydyy4jgHUfGm1IArLKP-xSaU=&hl=en-IN&docid=CkPsZNSJIzgQlM)
 
+[[3] [3.1]](https://www.quora.com/What-are-the-best-sensors-to-be-used-in-smart-stick-cane-for-blind-people-to-avoid-obstacle-such-as-walls-and-holes)
+
+[[4]](https://www.medgadget.com/2007/07/lomak_light_operated_mouse_and_keyboard_gets_2007_idea_gold.html)
+
+[[5]](https://www.allsightsolutions.net/product/braille-edge-40-deaf-blind-communicator/)
+
+[[6]](https://www.springwise.com/smart-prosthetic-limb-sees-makes-motion-natural/)
+
+[[7]](https://en.wikipedia.org/wiki/Wheelchair#/media/File:Pride_Jazzy_Select_power_chair_001.JPG)
+
+[[8]](https://en.wikipedia.org/wiki/Hearing_aid)
+
+**_journal references_**
+
+(1)	 Michael, John W., and John H. Bowker, eds. Atlas of amputations and limb deficiencies: surgical, prosthetic, and rehabilitation principles. American Academy of Orthopaedic Surgeons, 2004.  [_selected_]
+
+(2)	Naseer, N. and Hong, K.S., 2015. fNIRS-based brain-computer interfaces: a review. Frontiers in human neuroscience, 9, p.3.
+
+(3)	NALAGE, SHUBHANGI, and KIRAN NALAWADE. "SMART BLIND STICK."
+
+(4)	Donnelly, T., Davey, P.J. and Carlyon, S., 1997. Laser-operated mouse for a physically disabled child.
+
+(5)	Michael JW, Bowker JH, editors. Atlas of amputations and limb deficiencies: surgical, prosthetic, and rehabilitation principles. American Academy of Orthopaedic Surgeons; 2004.
+
+(6)	Cox, Robyn M., and Genevieve C. Alexander. "The abbreviated profile of hearing aid benefit." Ear and hearing 16, no. 2 (1995): 176-186.
+
+
+
+
+**videos**                   (_source_   www.youtube.com)
+
+[**[1 _selected_]** ](https://www.youtube.com/watch?v=YNwfXeLlqsU)   
+
+[[2]](https://www.youtube.com/watch?v=AwzSyT_8YVI)
+
+[[3]](https://www.youtube.com/watch?v=Y7jYWkFmwXg)
+
+[[4]](https://www.youtube.com/watch?v=9rhFUinDlR4)
+
+[[5]](https://www.youtube.com/watch?v=sKdIBH-Roxw)
+
+[[6]](https://www.youtube.com/watch?v=doSynaDdEBA)
+
+[[7]](https://www.youtube.com/watch?v=LoAZC4oq5ZI)
+
+[[8]](https://www.youtube.com/watch?v=DSBYdcfTvDI )
 
 
 
