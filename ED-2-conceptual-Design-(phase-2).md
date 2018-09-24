@@ -120,7 +120,7 @@ The best concept selected is Design Idea 4
 |  | Portability | 7( 1) | compact |
 |  | Use of standard parts | 5( 2) | Very much available |
 |  | Cost | 3(1) | Around (+ or –) on budget |
-| 3 | safety | 9(-1 ) | Hydraulic may be sometimes, bring issue |
+| 3 | safety | 9(-1 ) | brings issue |
 |  | Ease of Use | 8( -2) | More power needed |
 |  | Portability | 7( -1) | Not at all, difficult to carry |
 |  | Use of standard parts | 5( 1) | No, regularly  made parts |
