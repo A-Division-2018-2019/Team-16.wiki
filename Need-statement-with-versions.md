@@ -78,7 +78,7 @@ _Version 1.1_
 	
 _Version 1.2_.
 
-| Design a prosthetic, for physically challenged people, of all ages, which is safe, cost efficient/affordable, nice user interface and easy to maintain and should be within price range (500-50,000 INR[1]),weight limit by 210-800[2] grams with less maintenance. |
+| Design a prosthetic hand, for physically challenged people, which is safe, cost efficient/affordable, nice user interface and easy to maintain. Should be within price range (500-50,000 INR[1]),weight limit by 210-800[2] grams with less maintenance. |
 | - |
 
 
@@ -96,9 +96,9 @@ _Version 1.2_.
 
 **Problem Definition**
 
-_version 3.3_
+_version 1.3_
 
-| Design a product, for physically challenged people, of all ages, which is safe, cost efficient/affordable, nice user interface and easy to maintain. And should be within price range (500-50,000 INR[2]),weight limit by 210-800[1] grams, with less maintenance. It gives flexible movement, with spring mechanism. And also lifting and pushing can be done with ease.|
+| Design a prosthetic hand, for physically challenged people, which is safe, cost efficient/affordable, nice user interface and easy to maintain. Should be within price range (500-50,000 INR[1]),weight limit by 210-800[2] grams with less maintenance. Should gives flexible movement, with spring mechanism. And also lifting and pushing can be done with ease.|
 | - |
 
 
