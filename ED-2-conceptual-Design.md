@@ -113,7 +113,3 @@ on the information based on the above data, we get:
  ![capture ed 2](https://user-images.githubusercontent.com/42428997/45914235-b43f0680-be5f-11e8-8ddf-c7acb607f345.PNG)
 
 
- ![capture ed 3](https://user-images.githubusercontent.com/42428997/45914277-2dd6f480-be60-11e8-9bd1-9abfbd35dbb0.PNG) 
-
-
- ![capture ed 4](https://user-images.githubusercontent.com/42428997/45914288-6ecf0900-be60-11e8-8c5f-dc8931cfb900.PNG)
