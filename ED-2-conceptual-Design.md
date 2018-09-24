@@ -1,7 +1,7 @@
 
 **Task 2.1: For the chosen need statement, writing the _problem definition_**
 | - | 
-Design a prosthetic arm, which is easy to use, helps a person, to perform daily activities, with ease. With nice User interface, effective grip, non-toxic materials 
+Design a prosthetic hand, for physically challenged people, which is safe, cost efficient/affordable, nice user interface and easy to maintain. Should be within price range (500-50,000 INR),weight limit by 210-800 grams with less maintenance. Should gives flexible movement, with spring mechanism. And also lifting and pushing can be done with ease.
 
 
 **Task 2.2: Write _Use case diagram_ to represent the above system.**
