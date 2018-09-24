@@ -25,13 +25,16 @@ design idea 2
 
  ![capture ed 2](https://user-images.githubusercontent.com/42428997/45914235-b43f0680-be5f-11e8-8ddf-c7acb607f345.PNG)
 
+
 Features:
+
 
 	Mechanical hand
 
 	Runs on electricity
 
 	Required to be attached on body
+
 
 
 Design Idea 3 
