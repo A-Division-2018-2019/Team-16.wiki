@@ -1,7 +1,9 @@
 Conceptual Design (continuation);                                                                                                                                        Phase 2
 
 
-Designing a prosthetic arm ,which is easy to use, helps a person, to perform daily activities, with ease. With nice User interface, effective grip, non-toxic materials. Below are the designs and concepts developed.
+| Design a prosthetic hand, for physically challenged people, which is safe, cost efficient/affordable, nice user interface and easy to maintain. Should be within price range (500-50,000 INR),weight limit by 210-800 grams with less maintenance. Should gives flexible movement, with spring mechanism. And also lifting and pushing can be done with ease.|
+| - |
+
 
 design idea 1
 
