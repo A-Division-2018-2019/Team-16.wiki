@@ -8,6 +8,9 @@ Conceptual Design (continuation);                                               
 design idea 1
 
 
+ ![capture ed 1](https://user-images.githubusercontent.com/42428997/45914208-4b578e80-be5f-11e8-9a97-d9d483a9405f.PNG)
+
+
 
 Features:
 
@@ -20,7 +23,7 @@ Features:
 
 design idea 2
 
-
+ ![capture ed 2](https://user-images.githubusercontent.com/42428997/45914235-b43f0680-be5f-11e8-8ddf-c7acb607f345.PNG)
 
 Features:
 
