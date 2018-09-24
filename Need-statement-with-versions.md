@@ -1,6 +1,6 @@
 **Need Statement 1**
 
-| People with special needs, need assistance for their day today activities like eating,buttoning the shirt, combing,wearing shoes and drinking. Design a way to help such people to carry out their day today activities without assistance of other persons. Your solutions should concentrate on ease and comfort of the user. |
+| People with special needs, need assistance for their day today activities like eating, buttoning the shirt, combing, wearing shoes and drinking. Design a way to help such people to carry out their day today activities without assistance of other persons. Your solutions should concentrate on ease and comfort of the user. |
 | - |
 
 **Our problem**
@@ -22,7 +22,7 @@ _Table 1_ Data on survey and customer interaction
 | - | - |
 | 1.weight of other products manufactured in market by other product makers? | Total weight 210-800 grams[2]|
 | 2.Clients of age group? | All age Compatibility |
-| 3.cost of products in market? | 685-5,00,000 INR[1]|
+| 3.cost of products in market? | 685-5,00,000 INR|
 | 4.most designs? | New and different(according to the client’s requirements)|
 
 _Table 1.1_  client’s  objectives
@@ -73,9 +73,9 @@ _Version 1.1_
 
 **1.3**  _Identifying Constraints_
 
-1.Cost should be within 500-50,000 INR[2]
+1.Cost should be within 500-50,000 INR
 
-2.Weight limit 210-800 grams[1]
+2.Weight limit 210-800 grams
 
 3.Less Maintenance
 
