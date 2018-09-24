@@ -80,7 +80,8 @@ Glass box
 >Glass box chart
 
 
-![glass box](https://user-images.githubusercontent.com/42428997/45918064-c8eebf00-be9e-11e8-9a23-56b768799375.PNG)
+![glass box 1](https://user-images.githubusercontent.com/42509121/45937244-fe4cf700-bfdb-11e8-8466-c9c9e1ad927a.PNG)
+
 
 
 on the information based on the above data, we get:
