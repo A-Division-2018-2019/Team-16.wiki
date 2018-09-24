@@ -1,1 +1,135 @@
-working on it
+Conceptual Design (continuation);                                                                                                                                        Phase 2
+
+
+Designing a prosthetic arm ,which is easy to use, helps a person, to perform daily activities, with ease. With nice User interface, effective grip, non-toxic materials. Below are the designs and concepts developed.
+
+design idea 1
+
+
+
+Features:
+
+	Digital hand
+
+	Runs on program
+
+	Require electricity
+
+
+design idea 2
+
+
+
+Features:
+
+	Mechanical hand
+
+	Runs on electricity
+
+	Required to be attached on body
+
+
+Design Idea 3 
+
+
+Features:
+	Mechanical hand
+
+	Runs on hydraulic pressure
+
+	The liquid must be changed, after the calculated period
+
+Design Idea 4
+
+
+
+Features
+Mechanical hand
+
+Runs on elastic energy
+
+Required to be attached on body
+
+
+
+
+
+
+
+
+_below are the identified and prioritised objectives_
+
+
+|1.safety |
+| - |
+| 2.Ease of Use |
+| 3.Portability |
+| 4.Use of standard parts |
+| 5.cost |
+
+
+_Assign weightage for the stated objectives_
+
+
+| objectives | weightage |
+|  -  |  -  |
+| safety | 9 |
+| Ease of use | 8 |	
+| portability | 7 |
+| Use of standard parts | 5 |
+| cost | 3 |	                                   
+
+
+Analysing  the above data, we conclude the Pugh chart:
+
+Pugh Chart
+
+
+| objectives | Design Idea 1 | Design Idea 2 |Design Idea 3 | Design Idea 4 |
+| - | - | - | - | - |
+| Safety | ++ | + | - | datum |
+| Ease of use | ++ | + | - - | datum |
+| Portability | + | + | - | datum |
+| Use of standard parts | ++ | ++ | + | datum |
+| Cost | + | + | + | datum |
+| +score | 54 | 37 | 8 | 0 |
+| -score | 0 | 0 | -32 | 0 |
+| Total | _54_ | 37 | -24 | 0 |
+
+The best concept selected is Design Idea 4 
+
+**_justification_**
+
+| design idea | objectives | score given | justification |
+| - | - | - | - |
+| 1 | safety | 9(2) | full protection |
+|  | Ease of Use | 8(2) | No need to be good at technical stuff |
+|  | Portability | 7(1) | Fully portable |
+|  |Use of standard parts | 5(2) |	Available everywhere |
+|  | Cost | 3(1) | In budget |
+| 2 | safety |	9(1) | More secured |
+|  | Ease of Use | 8(1) | Very easy |
+|  | Portability | 7( 1) | compact |
+|  | Use of standard parts | 5( 2) | Very much available |
+|  | Cost | 3(1) | Around (+ or –) on budget |
+| 3 | safety | 9(-1 ) | Hydraulic may be sometimes, bring issue |
+|  | Ease of Use | 8( -2) | More power needed |
+|  | Portability | 7( -1) | Not at all, difficult to carry |
+|  | Use of standard parts | 5( 1) | No, regularly  made parts |
+|  | Cost | 3(1 ) | Cost efficient 
+| 4 | safety | Datum | Easy, one hand use |
+|  | Ease of Use | Datum | Comfortable |
+|  | Portability | Datum | Very high |
+|  | Use of standard parts | Datum | Available |
+|  | Cost | Datum | in budget |
+
+Therefore, we  conclude the Design Idea on the above parameters;
+
+
+And the Design Idea is **_Design Idea 1_**
+ 
+
+
+
+ 
+ 
