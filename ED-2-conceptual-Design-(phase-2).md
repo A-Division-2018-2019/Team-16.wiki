@@ -84,9 +84,9 @@ _Assign weightage for the stated objectives_
 | objectives | weightage |
 |  -  |  -  |
 | safety | 9 |
-| Ease of use | 8 |	
-| portability | 7 |
-| Use of standard parts | 5 |
+| Ease of use | 7 |	
+| portability | 5 |
+| Use of standard parts | 4 |
 | cost | 3 |	                                   
 
 
@@ -112,26 +112,26 @@ The best concept selected is Design Idea 4
 
 | design idea | objectives | score given | justification |
 | - | - | - | - |
-| 1 | safety | 9(2) | full protection |
-|  | Ease of Use | 8(2) | No need to be good at technical stuff |
-|  | Portability | 7(1) | Fully portable |
-|  |Use of standard parts | 5(2) |	Available everywhere |
-|  | Cost | 3(1) | In budget |
-| 2 | safety |	9(1) | More secured |
-|  | Ease of Use | 8(1) | Very easy |
-|  | Portability | 7( 1) | compact |
-|  | Use of standard parts | 5( 2) | Very much available |
-|  | Cost | 3(1) | Around (+ or –) on budget |
-| 3 | safety | 9(-1 ) | brings issue |
-|  | Ease of Use | 8( -2) | More power needed |
-|  | Portability | 7( -1) | Not at all, difficult to carry |
-|  | Use of standard parts | 5( 1) | No, regularly  made parts |
-|  | Cost | 3(1 ) | Cost efficient 
-| 4 | safety | Datum | Easy, one hand use |
-|  | Ease of Use | Datum | Comfortable |
-|  | Portability | Datum | Very high |
-|  | Use of standard parts | Datum | Available |
-|  | Cost | Datum | in budget |
+| 1 | safety | Datum | full protection |
+|  | Ease of Use | Datum | No need to be good at technical stuff |
+|  | Portability | Datum | Fully portable |
+|  |Use of standard parts | Datum |	Available everywhere |
+|  | Cost | Datum | In budget |
+| 2 | safety |	0 | More secured |
+|  | Ease of Use | -14 | Very easy |
+|  | Portability | -10 | compact |
+|  | Use of standard parts | 4 | Very much available |
+|  | Cost | 6 | Around (+ or –) on budget |
+| 3 | safety | 0 | brings issue |
+|  | Ease of Use | 7 | More power needed |
+|  | Portability | 10 | Not at all, difficult to carry |
+|  | Use of standard parts | 8 | No, regularly  made parts |
+|  | Cost | 3 | Cost efficient 
+| 4 | safety | 0 | Easy, one hand use |
+|  | Ease of Use | 14 | Comfortable |
+|  | Portability | -5 | Very high |
+|  | Use of standard parts | -8 | Available |
+|  | Cost | -6 | in budget |
 
 Therefore, we  conclude the Design Idea on the above parameters;
 
