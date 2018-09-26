@@ -97,12 +97,12 @@ Pugh Chart
 
 | objectives | Design Idea 1 | Design Idea 2 |Design Idea 3 | Design Idea 4 |
 | - | - | - | - | - |
-| Safety | ++ | + | - | datum |
-| Ease of use | ++ | + | - - | datum |
-| Portability | + | + | - | datum |
-| Use of standard parts | ++ | ++ | + | datum |
-| Cost | + | + | + | datum |
-| +score | 54 | 37 | 8 | 0 |
+| Safety | Datum | 0 | 0 | 0 |
+| Ease of use | Datum | ++ | + | - |
+| Portability | Datum | -- | 0 | - |
+| Use of standard parts | Datum | -- | ++ | - |
+| Cost | Datum | -- | + | - |
+| +score | 22 | 37 | 8 | 0 |
 | -score | 0 | 0 | -32 | 0 |
 | Total | _54_ | 37 | -24 | 0 |
 
