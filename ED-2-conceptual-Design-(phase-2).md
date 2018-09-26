@@ -26,8 +26,6 @@ design idea 2
 
 
 ![captureq](https://user-images.githubusercontent.com/42428997/46064950-70fdd400-c18e-11e8-9f2f-2fce842d9f5f.PNG)
-
-_Design courtesy:Gagandeep_
  
 | Features |
 | - |
@@ -51,7 +49,7 @@ Features:
 
 Design Idea 4
 
-
+![img_20180926_125723](https://user-images.githubusercontent.com/42923540/46064334-c0430500-c18c-11e8-864e-4fe084817c73.jpg)
 
 Features
 Mechanical hand
