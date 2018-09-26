@@ -102,9 +102,9 @@ Pugh Chart
 | Portability | Datum | -- | 0 | - |
 | Use of standard parts | Datum | -- | ++ | - |
 | Cost | Datum | -- | + | - |
-| +score | 22 | 37 | 8 | 0 |
-| -score | 0 | 0 | -32 | 0 |
-| Total | _54_ | 37 | -24 | 0 |
+| +score | Datum | -10 | 18 | -19 |
+| -score | Datum | 24 | 0 | 19 |
+| Total | Datum | -14 | 28 | -5 |
 
 The best concept selected is Design Idea 4 
 
