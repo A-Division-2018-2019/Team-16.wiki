@@ -118,17 +118,17 @@ The best concept selected is Design Idea 4
 |  |Use of standard parts | Datum |	Available everywhere |
 |  | Cost | Datum | In budget |
 | 2 | safety |	0 | More secured |
-|  | Ease of Use | -14 | Very easy |
+|  | Ease of Use | +14 | Very easy |
 |  | Portability | -10 | compact |
-|  | Use of standard parts | 4 | Very much available |
-|  | Cost | 6 | Around (+ or –) on budget |
+|  | Use of standard parts | -8 | Very much available |
+|  | Cost | -6 | Around (+ or –) on budget |
 | 3 | safety | 0 | brings issue |
 |  | Ease of Use | 7 | More power needed |
-|  | Portability | 10 | Not at all, difficult to carry |
+|  | Portability | 0 | Not at all, difficult to carry |
 |  | Use of standard parts | 8 | No, regularly  made parts |
 |  | Cost | 3 | Cost efficient 
 | 4 | safety | 0 | Easy, one hand use |
-|  | Ease of Use | 14 | Comfortable |
+|  | Ease of Use | -7 | Comfortable |
 |  | Portability | -5 | Very high |
 |  | Use of standard parts | -8 | Available |
 |  | Cost | -6 | in budget |
