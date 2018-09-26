@@ -130,8 +130,8 @@ The best concept selected is Design Idea 4
 | 4 | safety | 0 | Easy, one hand use |
 |  | Ease of Use | -7 | Comfortable |
 |  | Portability | -5 | Very high |
-|  | Use of standard parts | -8 | Available |
-|  | Cost | -6 | in budget |
+|  | Use of standard parts | -4 | Available |
+|  | Cost | -3 | in budget |
 
 Therefore, we  conclude the Design Idea on the above parameters;
 
