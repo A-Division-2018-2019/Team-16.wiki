@@ -107,11 +107,11 @@ on the information based on the above data, we get:
 **conceptual Models** `Hand drawn`
 
 
- ![capture ed 1](https://user-images.githubusercontent.com/42428997/45914208-4b578e80-be5f-11e8-9a97-d9d483a9405f.PNG)
+ **1.**![capture ed 1](https://user-images.githubusercontent.com/42428997/45914208-4b578e80-be5f-11e8-9a97-d9d483a9405f.PNG)
 
 
- ![capture ed 2](https://user-images.githubusercontent.com/42428997/45914235-b43f0680-be5f-11e8-8ddf-c7acb607f345.PNG)
-![image](https://user-images.githubusercontent.com/42923540/46055370-5107e980-c169-11e8-8751-45e7cd9aa4f5.png)
+ **2**![capture ed 2](https://user-images.githubusercontent.com/42428997/45914235-b43f0680-be5f-11e8-8ddf-c7acb607f345.PNG)
+**3**![image](https://user-images.githubusercontent.com/42923540/46055370-5107e980-c169-11e8-8751-45e7cd9aa4f5.png)
 
 
 
