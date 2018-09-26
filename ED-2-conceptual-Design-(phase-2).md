@@ -21,6 +21,7 @@ Features:
 	Require electricity
 
 
+
 design idea 2
 
 
@@ -28,15 +29,11 @@ design idea 2
 
 _Design courtesy:Gagandeep_
  
-Features:
-
-
-	Mechanical hand
-
-	Runs on electricity
-
-	Required to be attached on body
-
+| Features |
+| - |
+| Mechanical hand |
+| Runs on electricity |
+| Required to be attached on body |
 
 
 Design Idea 3 
