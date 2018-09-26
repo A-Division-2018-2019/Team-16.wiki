@@ -23,9 +23,11 @@ Features:
 
 design idea 2
 
- ![capture ed 2](https://user-images.githubusercontent.com/42428997/45914235-b43f0680-be5f-11e8-8ddf-c7acb607f345.PNG)
 
+![captureq](https://user-images.githubusercontent.com/42428997/46064950-70fdd400-c18e-11e8-9f2f-2fce842d9f5f.PNG)
 
+_Design courtesy:Gagandeep_
+ 
 Features:
 
 
