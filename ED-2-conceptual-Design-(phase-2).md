@@ -38,8 +38,9 @@ Features:
 
 
 Design Idea 3 
-![image](https://user-images.githubusercontent.com/42923540/46055370-5107e980-c169-11e8-8751-45e7cd9aa4f5.png)
 
+
+![image](https://user-images.githubusercontent.com/42923540/46055370-5107e980-c169-11e8-8751-45e7cd9aa4f5.png)
 
 
 Features:
