@@ -49,7 +49,7 @@ Features:
 
 Design Idea 4
 
-![img_20180926_125723](https://user-images.githubusercontent.com/42923540/46064334-c0430500-c18c-11e8-864e-4fe084817c73.jpg)
+![image](https://user-images.githubusercontent.com/42923540/46065868-e7033a80-c190-11e8-8142-7d2a31b2e323.png)
 
 Features
 Mechanical hand
