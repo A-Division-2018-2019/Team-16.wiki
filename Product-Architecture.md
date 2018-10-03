@@ -14,3 +14,12 @@ Step 1. Creation Functional Structure
 
 
 
+
+
+
+
+step 2.
+
+
+
+
