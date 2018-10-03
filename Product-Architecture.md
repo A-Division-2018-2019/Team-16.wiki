@@ -26,6 +26,9 @@ step 2. Clustering of associated functions and sub functions into module chunks
 
 **Component Hierarchy**
 
+| ![ncnc](https://user-images.githubusercontent.com/42428997/46398360-8c2e8d80-c712-11e8-8c21-89ba2c35cb0c.PNG) |
+| - |
+
 
 
 
