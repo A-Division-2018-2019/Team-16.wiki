@@ -1,31 +1,28 @@
-Conceptual Design (continuation);                                                                                                                                        Phase 2
+Conceptual Design                                                                                                                                         Phase 2
 
 
 | Design a prosthetic hand, for physically challenged people, which is safe, cost efficient/affordable, nice user interface and easy to maintain. Should be within price range (500-50,000 INR),weight limit by 210-800 grams with less maintenance. Should gives flexible movement, with spring mechanism. And also lifting and pushing can be done with ease.|
 | - |
 
 
-design idea 1
+**design idea 1**
+
+![capture ed 1](https://user-images.githubusercontent.com/42428997/45914208-4b578e80-be5f-11e8-9a97-d9d483a9405f.PNG)  
 
 
- ![capture ed 1](https://user-images.githubusercontent.com/42428997/45914208-4b578e80-be5f-11e8-9a97-d9d483a9405f.PNG)
-
-
-
-Features:
-
-	Digital hand
-
-	Runs on program
-
-	Require electricity
+| Features |
+| - |
+|Digital hand|
+|Runs on program |
+|Require electricity|
 
 
 
 design idea 2
 
 
-![captureq](https://user-images.githubusercontent.com/42428997/46064950-70fdd400-c18e-11e8-9f2f-2fce842d9f5f.PNG)
+| ![captureq](https://user-images.githubusercontent.com/42428997/46064950-70fdd400-c18e-11e8-9f2f-2fce842d9f5f.PNG) |
+| - |
  
 | Features |
 | - |
@@ -34,8 +31,9 @@ design idea 2
 | Required to be attached on body |
 
 
-Design Idea 3 
 
+
+Design Idea 3 
 
 ![image](https://user-images.githubusercontent.com/42923540/46055370-5107e980-c169-11e8-8751-45e7cd9aa4f5.png)
 
@@ -45,11 +43,16 @@ Features:
 
 	Runs based on coding and circuits
 
-	Arudino based principle
+	Arduino based principle
 
-Design Idea 4
+
+
+
+Design Idea 4:
 
 ![image](https://user-images.githubusercontent.com/42923540/46065868-e7033a80-c190-11e8-8142-7d2a31b2e323.png)
+
+
 
 Features
 Mechanical hand
