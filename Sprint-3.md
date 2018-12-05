@@ -13,3 +13,6 @@ The next stage on working of our prototype was to interface it with the keyboard
 
 ## Flow chart
 
+![capture1 1](https://user-images.githubusercontent.com/42428997/49488334-3ab69200-f86c-11e8-8027-d83e35591734.PNG)
+
+
