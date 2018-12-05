@@ -22,3 +22,12 @@ And fix all the nuts and bolts, and the components are
 |Adapters|
 |servo motors|
 |Ardino Uno | 
+
+## Images
+
+![img-20181205-wa0004](https://user-images.githubusercontent.com/42428997/49486501-b0b6fb00-f864-11e8-872e-b5a2bc5149a2.jpg)
+
+![img-20181205-wa0000](https://user-images.githubusercontent.com/42428997/49486525-ccba9c80-f864-11e8-997d-02afa97d46c5.jpg)
+
+![img-20181204-wa0000](https://user-images.githubusercontent.com/42428997/49486542-e1973000-f864-11e8-9694-8cec7a469736.jpg)
+
