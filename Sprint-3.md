@@ -26,5 +26,7 @@ closed hand
 open hand
 ![0 02](https://user-images.githubusercontent.com/42428997/49490434-08aa2d80-f876-11e8-8afa-418ae0e5e67c.PNG)
 
+## Result
+All components worked to give , a working prototype.
 
 
