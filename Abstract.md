@@ -17,4 +17,8 @@ Our prototype has an Arduino Uno, servo motor, with  acrylic body, consumes 5V e
 3. Interfacing
 4. Prototyping Skills
 
+# Applications
+1. Can be used anywhere.
+2. helps to grab and hold an object.
+3. its mass is less.
  
