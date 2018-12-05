@@ -20,5 +20,11 @@ The next stage on working of our prototype was to interface it with the keyboard
 ![1 1](https://user-images.githubusercontent.com/42428997/49490257-262ac780-f875-11e8-9530-fbd48a9548da.PNG)
 
 ## Final Model
+closed hand
+![0 0](https://user-images.githubusercontent.com/42428997/49490417-f9c37b00-f875-11e8-964e-0ef30ba927df.PNG)
+
+open hand
+![0 02](https://user-images.githubusercontent.com/42428997/49490434-08aa2d80-f876-11e8-8afa-418ae0e5e67c.PNG)
+
 
 
