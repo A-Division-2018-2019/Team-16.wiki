@@ -11,7 +11,7 @@ The prototype consumes 5 Volts of electricity, it's simple U.I was what we were 
 # Demonstration
 Our prototype has an Arduino Uno, servo motor, with  acrylic body, consumes 5V energy. where all are interfaced together
 
-#Key learning
+# Key learning
 1. Time management
 2. Use of Arduino and its functions
 3. Interfacing
