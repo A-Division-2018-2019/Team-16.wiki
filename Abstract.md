@@ -1,6 +1,6 @@
 ### Abstract
 
-Our need statement was:
+Our need statement as printed on exibition day:
 
 ## To develop a prosthetic arm,for right hand disability.It should be of light weight,easy to wear,and simple U.I.,the total cost should be less than 5000 INR, and the weight should be less than 1 Kilogram,the dimensions should be of 12 X 7 X 8 inches.  
 
