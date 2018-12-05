@@ -17,5 +17,8 @@ The next stage on working of our prototype was to interface it with the keyboard
 
 ## circuit diagram
 
+![1 1](https://user-images.githubusercontent.com/42428997/49490257-262ac780-f875-11e8-9530-fbd48a9548da.PNG)
+
+## Final Model
 
 
