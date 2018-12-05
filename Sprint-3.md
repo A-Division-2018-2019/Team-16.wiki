@@ -12,3 +12,4 @@ The next stage on working of our prototype was to interface it with the keyboard
 | 6 | Keyboard | Plastic and circuit | to control servo motors | 1 unit only | -- |
 
 ## Flow chart
+
