@@ -34,3 +34,5 @@ interfacing Arduino Uno
 Uploading Arduino Program
 ![img-20181204-wa0000](https://user-images.githubusercontent.com/42428997/49486542-e1973000-f864-11e8-9694-8cec7a469736.jpg)
 
+## Conclusion
+The working of electrical component was successs.
