@@ -1,1 +1,0 @@
-### The Observation as recorded.
