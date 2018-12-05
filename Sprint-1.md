@@ -27,6 +27,8 @@ The entire base is made with acrylic sheet, its a cut out, cut in laser cutting 
 
 ![img-20181205-wa0002 2](https://user-images.githubusercontent.com/42428997/49485148-cd046900-f85f-11e8-8df2-46897c0985b5.jpg)
 
+## conclusion
+The model was ready.
 
 
 
